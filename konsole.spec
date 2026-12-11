@@ -80,6 +80,7 @@ A terminal emulator, similar to xterm, for KDE.
 %{_datadir}/metainfo/org.kde.konsole.appdata.xml
 %{_datadir}/applications/org.kde.konsole.desktop
 %{_datadir}/knotifications6/konsole.notifyrc
+%{_datadir}/config.kcfg/konsole.kcfg
 %{_qtdir}/plugins/konsoleplugins/konsole_quickcommandsplugin.so
 %{_datadir}/kio/servicemenus/konsolerun.desktop
 %{_datadir}/kglobalaccel/org.kde.konsole.desktop
